@@ -1,0 +1,13 @@
+name: fhauth
+main: com.khjxiaogu.fhauth.Main
+version: 0.0.1-SNAPSHOT
+authors:
+- khjxiaogu
+commands:
+  fhauth:
+    description: '验证登录'
+    permission: fhauth.admin
+permissions:
+  fhauth.admin:
+    description: '允许控制插件'
+    default: op
